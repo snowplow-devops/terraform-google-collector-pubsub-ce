@@ -1,6 +1,6 @@
 locals {
   module_name    = "collector-pubsub-ce"
-  module_version = "0.7.1"
+  module_version = "0.7.3"
 
   app_name    = "stream-collector"
   app_version = var.app_version
