@@ -25,14 +25,14 @@ A collector requires two output PubSub Topics and a Load Balancer which is deplo
 ```hcl
 module "raw_topic" {
   source  = "snowplow-devops/pubsub-topic/google"
-  version = "0.3.0"
+  version = "0.3.3"
 
   name = "raw-topic"
 }
 
 module "bad_1_topic" {
   source  = "snowplow-devops/pubsub-topic/google"
-  version = "0.3.0"
+  version = "0.3.3"
 
   name = "bad-1-topic"
 }
@@ -58,7 +58,7 @@ module "collector_pubsub" {
 
 module "collector_lb" {
   source  = "snowplow-devops/lb/google"
-  version = "0.3.0"
+  version = "0.4.4"
 
   name = "collector-lb"
 
