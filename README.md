@@ -42,7 +42,8 @@ module "collector_pubsub" {
 
   accept_limited_use_license = true
 
-  name = "collector-server"
+  name       = "collector-server"
+  project_id = var.project_id
 
   network    = var.network
   subnetwork = var.subnetwork
